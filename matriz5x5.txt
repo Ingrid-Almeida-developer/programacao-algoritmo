@@ -1,0 +1,95 @@
+import javax.swing.JOptionPane;
+
+package exercicio;
+public class Exercicio {
+    public static void main(String[] args) {
+        // declarando as matrizes
+        int[][] A = new int[5][5];
+        int[][] B = new int[5][5];
+        int[][] soma = new int[5][5];
+        int[][] subtracao = new int[5][5];
+        int[][] divisao = new int[5][5];
+        
+        // varrendo a matriz para que o usuario digite os valores da matriz A
+        System.out.println("Preencha a matriz A:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                A[i][j] = Integer.parseInt(JOptionPane.showInputDialog(null, "Digite um numero:"));
+            }
+        }
+        
+        // varrendo a matriz para que o usuario digite os valores da matriz B
+        System.out.println("Preencha a matriz B:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                B[i][j] = Integer.parseInt(JOptionPane.showInputDialog(null, "Digite um numero:"));
+            }
+        }
+        
+        // fazendo a varredura para somar os valores
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                soma[i][j] = A[i][j] + B[i][j];
+            }
+        }
+        
+        // fazendo a varredura para subtrair os valores
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                subtracao[i][j] = A[i][j] - B[i][j];
+            }
+        }
+        
+        // fazendo a varredura para dividir os valores
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                if(B[i][j] != 0) {
+                    divisao[i][j] = A[i][j] / B[i][j];
+                } else {
+                    B[i][j] = Integer.parseInt(JOptionPane.showInputDialog(null, "Nao e possivel dividir por 0, digite outro numero:"));
+                    divisao[i][j] = A[i][j] / B[i][j];
+                }
+            }
+        }
+        
+        System.out.println("\nMatriz A:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                System.out.print(A[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.println("\nMatriz B:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                System.out.print(B[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.println("\nMatriz soma:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                System.out.print(soma[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.println("\nMatriz subtracao:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                System.out.print(subtracao[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.println("\nMatriz divisao:\n");
+        for(int i = 0; i < 5; i++) {
+            for(int j = 0; j < 5; j++) {
+                System.out.print(divisao[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+    }
+}

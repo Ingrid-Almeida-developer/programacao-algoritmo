@@ -1,0 +1,55 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package exemplo;
+public class Exemplo {
+
+    public static void main(String[] args) {
+        // Declarando as matrizes
+        int[][] A = {
+            {10, 20},
+            {30, 40}    
+        };
+        
+        int[][] B = {
+            {2, 4},
+            {5, 8}
+        };
+        
+        int[][] C = new int[2][2];
+        
+        
+        // Fazendo a varredura para somar e atribuir a C
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                C[i][j] = A[i][j] + B[i][j];
+            }
+        }
+        
+        // Exibindo as 3 matrizes na tela
+        System.out.print("Matriz A:\n");
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                System.out.print(A[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.print("Matriz B:\n");
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                System.out.print(B[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+        
+        System.out.print("Matriz C:\n");
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                System.out.print(C[i][j] + "   ");
+            }
+            System.out.print("\n");
+        }
+    }
+}
